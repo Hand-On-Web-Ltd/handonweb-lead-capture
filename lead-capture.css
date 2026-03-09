@@ -1,0 +1,102 @@
+.lc-container {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  max-width: 480px;
+}
+
+.lc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lc-field label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.lc-required {
+  color: #e53e3e;
+}
+
+.lc-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.lc-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+textarea.lc-input {
+  resize: vertical;
+}
+
+.lc-gdpr {
+  font-size: 13px;
+  color: #555;
+}
+
+.lc-checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 400 !important;
+}
+
+.lc-checkbox {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+}
+
+.lc-submit {
+  padding: 12px 24px;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.lc-submit:hover {
+  background: #2563eb;
+}
+
+.lc-submit:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+}
+
+.lc-status {
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.lc-status-success {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.lc-status-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}

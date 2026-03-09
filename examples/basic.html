@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lead Capture Form - Example</title>
+  <link rel="stylesheet" href="../lead-capture.css">
+  <style>
+    body { font-family: sans-serif; padding: 40px; background: #f9fafb; }
+    h1 { color: #1f2937; }
+    #my-form { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Lead Capture Form</h1>
+  <div id="my-form"></div>
+
+  <script src="../index.js"></script>
+  <script>
+    const form = new LeadCapture({
+      container: document.getElementById('my-form'),
+      fields: [
+        { name: 'name', type: 'text', label: 'Your Name', required: true, placeholder: 'John Smith' },
+        { name: 'email', type: 'email', label: 'Email Address', required: true, placeholder: 'john@example.com' },
+        { name: 'phone', type: 'tel', label: 'Phone Number', placeholder: '+44 7700 900000' },
+        { name: 'message', type: 'textarea', label: 'How can we help?', placeholder: 'Tell us about your project...' }
+      ],
+      webhookUrl: 'https://httpbin.org/post',
+      gdprText: 'I agree to be contacted about services. View our privacy policy.',
+      honeypot: true,
+      submitText: 'Get in Touch'
+    });
+  </script>
+</body>
+</html>
